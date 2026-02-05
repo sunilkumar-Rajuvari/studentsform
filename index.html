@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details Form</title>
+</head>
+<body>
+
+<form method="post" action="sample.php">
+
+<fieldset>
+    <legend><b>Student Details</b></legend>
+
+    <!-- Student Name -->
+    <label for="std_name">Student Name:</label><br>
+    <input type="text" name="std_name" id="std_name" 
+           placeholder="Enter your name" required>
+    <br><br>
+
+    <!-- Student Marks -->
+    <label for="std_marks">Student Marks:</label><br>
+    <input type="number" name="std_marks" id="std_marks" 
+           min="0" max="100" required>
+    <br><br>
+
+    <!-- Email -->
+    <label for="email">Email ID:</label><br>
+    <input type="email" name="email" id="email" required>
+    <br><br>
+
+    <!-- Password -->
+    <label for="password">Create Password:</label><br>
+    <input type="password" name="password" id="password" required>
+    <br><br>
+
+    <!-- Gender -->
+    <label><b>Gender:</b></label><br>
+    <input type="radio" name="gender" value="female" required> Female<br>
+    <input type="radio" name="gender" value="male"> Male
+    <br><br>
+
+    <!-- Hobbies -->
+    <label><b>Hobbies:</b></label><br>
+    <input type="checkbox" name="hobbies[]" value="game"> Game<br>
+    <input type="checkbox" name="hobbies[]" value="reading"> Reading<br>
+    <input type="checkbox" name="hobbies[]" value="walking"> Walking
+    <br><br>
+
+    <!-- Date Time -->
+    <label for="datetime">Select Date & Time:</label><br>
+    <input type="datetime-local" name="datetime" id="datetime">
+    <br><br>
+
+    <!-- File Upload -->
+    <label for="file">Upload File:</label><br>
+    <input type="file" name="file" id="file">
+    <br><br>
+
+    <!-- Course Selection -->
+    <label for="course">Select Course:</label><br>
+    <select name="course" id="course" required>
+        <option value="">--Select Course--</option>
+        <option value="html">HTML</option>
+        <option value="css">CSS</option>
+        <option value="js">JavaScript</option>
+        <option value="java">Java</option>
+    </select>
+    <br><br>
+
+    <!-- Submit Button -->
+    <button type="submit">Submit</button>
+
+</fieldset>
+
+</form>
+
+</body>
+</html>
